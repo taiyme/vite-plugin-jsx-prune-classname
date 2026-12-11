@@ -33,9 +33,9 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@babel/generator": "7.29.14",
-    "@babel/parser": "7.29.14",
-    "@babel/traverse": "7.29.14"
+    "@babel/generator": "7.29.17",
+    "@babel/parser": "7.29.18",
+    "@babel/traverse": "7.29.18"
   },
   "devDependencies": {
     "@babel/types": "7.29.15",
